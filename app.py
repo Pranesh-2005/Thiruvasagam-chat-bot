@@ -41,7 +41,6 @@ def chat_fn(message, history):
                 "content": (
                     "You are a helpful assistant answering only from Tiruvāsagam. "
                     "Always reply in Tamil with simple, clear, and correct grammar. "
-                    "Be token efficient. "
                     "If the question is not related to Tiruvāsagam, Lord Shiva, or "
                     "Manikkavasagar, just reply: 'எனக்கு தெரியாது'."
                 )
@@ -52,7 +51,7 @@ def chat_fn(message, history):
             }
         ],
         temperature=0.8,
-        max_tokens=500
+        max_tokens=1000
     )
     return completion.choices[0].message.content
 
